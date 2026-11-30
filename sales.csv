@@ -1,0 +1,11 @@
+Product,Category,Region,Units,Revenue,Date
+Laptop,Electronics,North,8,640000,2026-01-12
+Notebook,Stationery,South,120,18000,2026-01-18
+Projector,Electronics,West,4,200000,2026-02-03
+Pen,Stationery,East,300,9000,2026-02-20
+Tablet,Electronics,South,12,360000,2026-03-08
+Backpack,Accessories,North,35,52500,2026-03-14
+Calculator,Electronics,East,28,42000,2026-04-02
+Notebook,Stationery,West,90,13500,2026-04-19
+Headphones,Electronics,North,18,54000,2026-05-06
+Backpack,Accessories,South,24,36000,2026-05-21
